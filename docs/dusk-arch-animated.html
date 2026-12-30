@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DUSK Architecture Walkthrough</title>
+<style>
+:root{--ink:#111827;--muted:#667085;--line:#d8dee8;--soft:#f8fafc;--green:#16834b;--green-soft:#eaf7ef;--red:#c73b3b;--red-soft:#fdeceb}
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:var(--ink);font-family:Inter,Arial,sans-serif}.page{max-width:1240px;margin:0 auto;padding:28px}.hero,.section{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px rgba(17,24,39,.06)}.hero{padding:24px 28px 18px}.brand{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e7ebf0;padding-bottom:18px}.brand img{width:245px;height:auto}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--muted)}h1{font-size:34px;line-height:1.15;margin:8px 0 0;text-align:right}.diagram{width:100%;display:block;margin-top:14px}.section{margin-top:20px;padding:25px 28px}.section h2{font-size:22px;margin:0 0 18px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{border:1px solid var(--line);border-radius:14px;padding:18px;position:relative;overflow:hidden}.step:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--ink)}.step.danger:before{background:var(--red)}.step.safe:before{background:var(--green)}.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800}.danger .num{background:var(--red)}.safe .num{background:var(--green)}h3{font-size:16px;margin:15px 0 8px}.step p{font-size:13px;line-height:1.55;color:var(--muted);margin:0}.principle{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:14px;padding:18px 22px;margin-top:20px}.principle strong{font-size:14px;letter-spacing:.8px}.principle span{color:#d0d5dd;font-size:13px}.pulse{width:10px;height:10px;border-radius:50%;background:#69d391;box-shadow:0 0 0 0 rgba(105,211,145,.55);animation:pulse 2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(105,211,145,0)}100%{box-shadow:0 0 0 0 rgba(105,211,145,0)}}@media(max-width:800px){.page{padding:12px}.brand{align-items:flex-start;gap:18px}.brand img{width:180px}h1{font-size:24px}.steps{grid-template-columns:1fr}.principle{align-items:flex-start;gap:14px;flex-direction:column}}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="hero">
+    <header class="brand">
+      <div><div class="eyebrow">DUSK / BEHAVIOURAL AI SECURITY</div><div style="font-size:30px;font-weight:900;letter-spacing:7px;margin-top:8px">DUSK</div></div>
+      <div><div class="eyebrow" style="text-align:right">ARCHITECTURE WALKTHROUGH</div><h1>Understand the action before it becomes impact.</h1></div>
+    </header>
+    <img class="diagram" src="dusk-arch-demo.svg" alt="DUSK three-stage action protection journey">
+  </section>
+  <section class="section">
+    <h2>The protection story in three moments</h2>
+    <div class="steps">
+      <article class="step"><span class="num">1</span><h3>Learn normal behavior</h3><p>DUSK builds a trusted per-agent baseline from known-good action types, target classes, tokens, and change values.</p></article>
+      <article class="step danger"><span class="num">2</span><h3>Expose the behavioral change</h3><p>A compromised agent still has valid credentials. The proposed action reveals the attack through new targets, values, and semantic intent.</p></article>
+      <article class="step safe"><span class="num">3</span><h3>Decide before execution</h3><p>Deterministic analysis and optional SIE signals produce an explainable verdict before the client calls the downstream target.</p></article>
+    </div>
+    <div class="principle"><div><strong>CREDENTIALS VERIFY IDENTITY. DUSK VERIFIES BEHAVIOUR.</strong><br><span>Watch first, establish confidence, then enforce.</span></div><div class="pulse" aria-hidden="true"></div></div>
+  </section>
+</main>
+</body>
+</html>
