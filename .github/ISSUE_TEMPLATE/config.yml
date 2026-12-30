@@ -1,0 +1,18 @@
+# Issue template chooser configuration.
+#
+# blank_issues_enabled: true keeps the "Open a blank issue" escape hatch.
+# Convention: the structured forms below are REQUIRED for routine bug reports
+# and feature requests. The blank-issue route is reserved for *important /
+# urgent* items that don't fit a form (e.g. coordinated triage, RFC-style
+# design notes, incident follow-ups). Security vulnerabilities must NOT use a
+# public issue, use the private advisory link below.
+blank_issues_enabled: true
+
+contact_links:
+  - name: Security policy and private reporting
+    url: https://github.com/OWASP/DUSK/security/advisories/new
+    about: >-
+      Use GitHub private vulnerability reporting for suspected vulnerabilities.
+  - name: Questions & discussion
+    url: https://app.slack.com/client/T04T40NHX/C0D0QFTMT9V
+    about: Ask usage questions or share ideas in the OWASP Slack workspace.

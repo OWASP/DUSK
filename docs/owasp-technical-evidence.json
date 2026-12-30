@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "project": "DUSK",
+  "scope": "Technical evidence for an OWASP Incubator tool project application",
+  "status": "technical-evidence-defined",
+  "evidence": [
+    {
+      "id": "open-governance",
+      "status": "implemented",
+      "paths": ["GOVERNANCE.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md"]
+    },
+    {
+      "id": "open-licensing",
+      "status": "implemented",
+      "paths": ["LICENSE", "LICENSE-docs.md"]
+    },
+    {
+      "id": "security-process",
+      "status": "implemented",
+      "paths": ["SECURITY.md", "docs/threat-model.md", "docs/security-self-assessment.md"]
+    },
+    {
+      "id": "architecture-and-hardening-boundary",
+      "status": "documented",
+      "paths": ["docs/ARCHITECTURE.md", "docs/production-hardening.md"]
+    },
+    {
+      "id": "deterministic-policy-enforcement",
+      "status": "implemented",
+      "paths": ["src/dusk/policies/enterprise-v1.yaml", "docs/enterprise-policy-pack.md"]
+    },
+    {
+      "id": "reproducible-watch-and-enforce-validation",
+      "status": "implemented-and-ci-gated",
+      "paths": [
+        "dusk-agent-harness/compose.yml",
+        "dusk-agent-harness/compose.ci.yml",
+        "dusk-agent-harness/compose.enforce.yml",
+        "dusk-agent-harness/contracts/gate.openapi.yaml",
+        "dusk-agent-harness/scripts/run_owasp_demo.sh",
+        "ci/shieldtech-workflows/dusk.yml"
+      ]
+    },
+    {
+      "id": "ci-security-controls",
+      "status": "implemented",
+      "paths": ["ci/shieldtech-workflows/dusk.yml", "docs/ci-security.md"]
+    },
+    {
+      "id": "application-readiness-tracking",
+      "status": "documented",
+      "paths": [
+        "docs/owasp-readiness-tracker.md",
+        "docs/github-owasp-settings.md"
+      ]
+    }
+  ],
+  "external_gates": [
+    {"id": "leader-membership", "status": "confirmed-privately"},
+    {"id": "leader-consent-and-private-details", "status": "pending-private-submission"},
+    {"id": "default-branch-promotion", "status": "implemented"},
+    {"id": "release-artifacts", "status": "published-and-verified"},
+    {
+      "id": "demo-recording",
+      "status": "published-and-verified",
+      "url": "https://github.com/ShieldTech-Ltd/DUSK/releases/download/v0.2.0/dusk-owasp-demo-v0.2.0.mp4",
+      "sha256": "73bea21549c8595b7b82814d21031cb7e075d18368f5cd358d0bc931de95960b"
+    },
+    {"id": "pull-request-configuration", "status": "maintainer-reviewed-no-change"},
+    {"id": "public-repository-metadata", "status": "pending-configuration"},
+    {"id": "owasp-service-desk-submission", "status": "pending-authorization"},
+    {"id": "owasp-acceptance", "status": "not-requested"}
+  ]
+}

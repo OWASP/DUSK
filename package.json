@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pretest:worker": "node scripts/ci/picomatch-backport.cjs apply .",
+    "predeploy:worker:dry-run": "node scripts/ci/picomatch-backport.cjs apply .",
+    "predeploy:worker:bundle-dry-run": "node scripts/ci/picomatch-backport.cjs apply .",
+    "pretypes:worker": "node scripts/ci/picomatch-backport.cjs apply .",
+    "test:worker": "vitest run --config workers/dusk-gateway/vitest.config.ts",
+    "typecheck:worker": "tsc --noEmit && tsc --noEmit -p workers/dusk-gateway/test",
+    "deploy:worker:dry-run": "wrangler deploy --dry-run",
+    "deploy:worker:bundle-dry-run": "wrangler deploy --dry-run --containers-rollout=none",
+    "types:worker": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.0.0",
+    "typescript": "^5.9.2",
+    "vitest": "^4.1.11",
+    "wrangler": "^4.129.0"
+  }
+}
